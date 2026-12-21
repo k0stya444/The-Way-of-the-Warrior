@@ -6,18 +6,18 @@
 
 *A dark fairy-tale 2.5D action platformer: 2D gameplay, real 3D rendering with a toon shader and ink outlines. Written in Kotlin on libGDX; runs on Android and desktop. All models, animations, textures, UI and audio are generated in code — the game ships with no image, model or sound files.*
 
-<!--
-Скриншоты: положите картинки в docs/screenshots/ и раскомментируйте этот блок.
+## Превью
 
 <p align="center">
   <img src="docs/screenshots/menu.png" width="49%" alt="Главное меню">
-  <img src="docs/screenshots/forest.png" width="49%" alt="Тёмный лес">
+  <img src="docs/screenshots/gameplay.png" width="49%" alt="Игровой экран: Тёмный лес, получен Осколок Рассвета">
 </p>
 <p align="center">
-  <img src="docs/screenshots/boss.png" width="49%" alt="Бой с боссом">
-  <img src="docs/screenshots/castle.png" width="49%" alt="Замок теней">
+  <img src="docs/screenshots/story-guardians.png" width="49%" alt="Вступление: четыре Стража с самоцветами-ключами">
+  <img src="docs/screenshots/story-shard.png" width="49%" alt="Вступление: Хранитель маяка отдаёт Осколок Рассвета">
 </p>
--->
+
+*Кадры получены тестовым стендом проекта: настоящий интерфейс и сцена игры, отрисованные на процессоре. На устройстве цвета и сглаживание могут немного отличаться.*
 
 ## О игре
 
@@ -121,6 +121,7 @@ game-project/
 │       └── Audio.kt           синтез и воспроизведение звука
 ├── android/       AndroidLauncher + манифест (одна Activity)
 ├── desktop/       DesktopLauncher (LWJGL3, окно 1280×720)
+├── docs/screenshots/  картинки для README
 └── assets/fonts/  два шрифта (DejaVu)
 ```
 
