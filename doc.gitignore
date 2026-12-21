@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Нативные библиотеки libGDX: копируются при сборке (copyAndroidNatives)
+android/libs/
+
+# Звуки, которые игра синтезирует при первом запуске на ПК
+assets/*.wav
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Сборки и ключи
+*.apk
+*.aab
+*.jks
+*.keystore
